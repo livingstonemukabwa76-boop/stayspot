@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Stayspot Global",
+  "description": "A professional, role-based rental management system for Kenya and global markets. Features comprehensive dashboards, property listings, and real-time chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
